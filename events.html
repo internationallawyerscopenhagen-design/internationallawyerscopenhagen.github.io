@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events | International Lawyers Copenhagen</title>
+<meta name="description" content="Networking events, panels and coffee chats for international and Danish lawyers in Copenhagen.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F5F4F0;--sand:#EAE7DF;--slate:#526B74;--green:#344E41;--ink:#1E3033;--mist:#E6E2D6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Raleway,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;margin:0}
+a{color:var(--green)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin:0 0 14px}
+.dark{background:var(--slate);color:#fff}
+.dark .eyebrow{color:var(--mist)}
+.dark h1,.dark h2{color:#fff}
+section{padding:96px 0}
+h2{font-size:42px;line-height:1.15;color:var(--green);margin-bottom:20px}
+.lead{font-size:19px;max-width:680px;margin:0 0 40px}
+.btn{display:inline-block;padding:15px 30px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid var(--ink);background:var(--cream);color:var(--ink);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.solid{background:var(--slate);border-color:var(--slate);color:#fff}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+/* header */
+header{background:var(--cream);border-bottom:1px solid #DEDBD2;position:sticky;top:0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 32px;max-width:1160px;margin:0 auto;flex-wrap:wrap}
+.nav img{width:72px;height:72px;display:block}
+.nav nav{display:flex;gap:24px;flex-wrap:wrap;font-size:15px;font-weight:500}
+.nav nav a{color:var(--ink);text-decoration:none}
+.nav nav a:hover{color:var(--slate)}
+/* hero */
+.hero{padding:120px 0}
+.hero h1{font-size:60px;line-height:1.1;max-width:820px;margin-bottom:24px}
+.hero p{font-size:19px;max-width:620px;margin:0 0 36px;color:#F1F3F3}
+/* cards */
+.grid{display:grid;gap:24px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:#fff;padding:32px}
+.card h3{font-size:22px;line-height:1.3;color:var(--green);margin-bottom:10px}
+.card p{margin:0;font-size:16px}
+.card.slate{background:var(--slate);color:#fff}
+.card.slate h3{color:#fff}
+.sand{background:var(--sand)}
+/* form */
+form{display:grid;gap:16px;max-width:640px}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+input,select{width:100%;padding:13px 14px;font:inherit;font-size:16px;border:1px solid #B9B2A3;background:#fff;color:var(--ink)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:20px;height:20px;margin-top:3px;flex:none}
+.small{font-size:13px;color:var(--mist)}
+.small a{color:#fff}
+footer{background:var(--ink);color:#DDE3E4;font-size:14px;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{color:#fff}
+@media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+ section{padding:56px 0}.hero{padding:72px 0}
+ .wrap,.nav{padding-left:20px;padding-right:20px}
+ .hero h1{font-size:36px}h2{font-size:28px}
+ .g4,.g2{grid-template-columns:1fr}
+ .nav img{width:56px;height:56px}
+ .nav nav{gap:16px;font-size:14px}
+}
+
+.page-hero{padding:96px 0 80px}
+.page-hero h1{font-size:52px;line-height:1.1;max-width:820px;margin-bottom:20px}
+.page-hero p{font-size:19px;max-width:640px;margin:0;color:#F1F3F3}
+.nav nav a.on{color:var(--slate);text-decoration:underline;text-underline-offset:6px}
+.person{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:start;background:#fff;padding:32px}
+.person img,.person .ph{width:200px;height:200px;object-fit:cover;display:block}
+.person .ph{background:var(--slate);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:56px}
+.person h3{font-size:26px;color:var(--green);margin-bottom:4px}
+.role{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin:0 0 14px}
+.person p{margin:0 0 12px}
+.article{max-width:760px}
+.article h3{font-size:26px;color:var(--green);margin:40px 0 12px}
+.article p,.article li{font-size:17px}
+.article ul{padding-left:22px}
+.article li{margin-bottom:8px}
+.toc{display:grid;gap:12px;margin:0 0 48px;padding:0;list-style:none}
+.toc a{display:flex;justify-content:space-between;padding:18px 24px;background:#fff;text-decoration:none;color:var(--green);font-family:'Playfair Display',serif;font-size:20px}
+.toc a:hover{background:var(--slate);color:#fff}
+.guide{background:#fff;padding:48px;margin-bottom:32px;scroll-margin-top:110px}
+.guide h2{font-size:34px}
+.note{background:var(--sand);padding:20px 24px;font-size:15px;margin-top:24px}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps li{background:#fff;padding:28px;color:var(--ink)}
+.steps b{display:block;font-family:'Playfair Display',serif;font-size:20px;color:var(--green);margin-bottom:8px;font-weight:500}
+@media (max-width:640px){
+ .page-hero h1{font-size:34px}
+ .person{grid-template-columns:1fr;padding:24px}
+ .person img,.person .ph{width:140px;height:140px}
+ .guide{padding:28px 20px}.guide h2{font-size:26px}
+ .steps{grid-template-columns:1fr}
+}
+.photo{background-color:var(--slate);background-size:cover;background-position:center}
+.band{height:380px;background-size:cover;background-position:center 60%}
+@media (max-width:640px){.band{height:220px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <a href="index.html"><img src="logo.png" alt="International Lawyers Copenhagen, home"></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="events.html" class="on" aria-current="page">Events</a><a href="careers.html">Career guides</a><a href="index.html#newsletter">Newsletter</a><a href="about.html#partners">Partnerships</a><a href="index.html#join">Join</a></nav>
+ </div>
+</header>
+<main>
+
+<section class="photo page-hero dark" style="background-image:linear-gradient(rgba(30,48,51,.62),rgba(82,107,116,.78)),url('https://images.unsplash.com/photo-1634763240780-73bef3252f3e?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1800')"><div class="wrap">
+ <p class="eyebrow">Events</p>
+ <h1>Where members meet.</h1>
+ <p>Panels, networking evenings and informal coffee chats in Copenhagen. Nobody likes walking into a room full of strangers, so at our events you won't stay a stranger for long.</p>
+</div></section>
+
+<section id="upcoming"><div class="wrap">
+ <p class="eyebrow">Upcoming</p>
+ <h2>Next event</h2>
+ <div class="person" style="grid-template-columns:minmax(0,1fr)">
+  <div>
+   <h3>At Ganni</h3>
+   <p>More details about our second event are coming soon.</p>
+  </div>
+ </div>
+ <p style="margin-top:24px">Want to hear about events first? <a href="index.html#join">Become a member</a> and we'll send you every invitation.</p>
+</div></section>
+
+<section class="sand" id="formats"><div class="wrap">
+ <p class="eyebrow">What we organise</p>
+ <h2>Our event formats</h2>
+ <div class="grid g4" style="margin-top:20px">
+  <div class="card"><h3>Panel evenings</h3><p>International and Danish lawyers on practising across legal systems, followed by networking.</p></div>
+  <div class="card"><h3>Coffee chats</h3><p>Small, informal meet-ups where newcomers can ask anything.</p></div>
+  <div class="card"><h3>Networking matches</h3><p>Sign up and we pair you with another member for a one-to-one coffee each month.</p></div>
+  <div class="card"><h3>Career sessions</h3><p>Workshops with recruiters and hiring lawyers on CVs, interviews and the Danish market.</p></div>
+ </div>
+</div></section>
+
+<section id="past"><div class="wrap">
+ <p class="eyebrow">Past events</p>
+ <h2>Legal Practice Across Borders</h2>
+ <p class="role">November 2026 · GoGift's offices, Copenhagen</p>
+ <p class="lead">Where do you start when you’ve trained in one legal system and want to work in another? That question shaped our first event, which brought together international and Danish lawyers for a panel discussion followed by an evening of networking.</p>
+ <div class="grid g2">
+  <div class="card"><h3>What we discussed</h3><p>We focused on the first steps: getting to know an unfamiliar legal market, recognising which skills carry over, and building a professional network when you’re new to Copenhagen.</p></div>
+  <div class="card"><h3>Thank you</h3><p>A big thank you to GoGift for hosting us, and to everyone who came along to our very first event.</p></div>
+ </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <h2>Want to host or speak at an event?</h2>
+ <p class="lead" style="color:#F1F3F3">We are always looking for venues, speakers and ideas. Law firms and in-house teams are especially welcome.</p>
+ <a class="btn" href="mailto:internationallawyerscopenhagen@gmail.com?subject=Hosting%20or%20speaking%20at%20an%20ILC%20event">Get in touch</a>
+</div></section>
+</main>
+<footer>
+ <div class="wrap">
+  <span>© 2026 International Lawyers Copenhagen · Copenhagen, Denmark · Photos: Unsplash</span>
+  <span><a href="https://www.instagram.com/internationallawyerscopenhagen/">Instagram</a> · <a href="mailto:internationallawyerscopenhagen@gmail.com">Contact</a> · <a href="privacy.html">Privacy policy</a></span>
+ </div>
+</footer>
+</body>
+</html>

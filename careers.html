@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Career guides | International Lawyers Copenhagen</title>
+<meta name="description" content="Practical career guides for international lawyers in Denmark: the Danish legal CV, interviews, networking and the hiring market.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F5F4F0;--sand:#EAE7DF;--slate:#526B74;--green:#344E41;--ink:#1E3033;--mist:#E6E2D6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Raleway,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;margin:0}
+a{color:var(--green)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin:0 0 14px}
+.dark{background:var(--slate);color:#fff}
+.dark .eyebrow{color:var(--mist)}
+.dark h1,.dark h2{color:#fff}
+section{padding:96px 0}
+h2{font-size:42px;line-height:1.15;color:var(--green);margin-bottom:20px}
+.lead{font-size:19px;max-width:680px;margin:0 0 40px}
+.btn{display:inline-block;padding:15px 30px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid var(--ink);background:var(--cream);color:var(--ink);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.solid{background:var(--slate);border-color:var(--slate);color:#fff}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+/* header */
+header{background:var(--cream);border-bottom:1px solid #DEDBD2;position:sticky;top:0;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 32px;max-width:1160px;margin:0 auto;flex-wrap:wrap}
+.nav img{width:72px;height:72px;display:block}
+.nav nav{display:flex;gap:24px;flex-wrap:wrap;font-size:15px;font-weight:500}
+.nav nav a{color:var(--ink);text-decoration:none}
+.nav nav a:hover{color:var(--slate)}
+/* hero */
+.hero{padding:120px 0}
+.hero h1{font-size:60px;line-height:1.1;max-width:820px;margin-bottom:24px}
+.hero p{font-size:19px;max-width:620px;margin:0 0 36px;color:#F1F3F3}
+/* cards */
+.grid{display:grid;gap:24px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:#fff;padding:32px}
+.card h3{font-size:22px;line-height:1.3;color:var(--green);margin-bottom:10px}
+.card p{margin:0;font-size:16px}
+.card.slate{background:var(--slate);color:#fff}
+.card.slate h3{color:#fff}
+.sand{background:var(--sand)}
+/* form */
+form{display:grid;gap:16px;max-width:640px}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+input,select{width:100%;padding:13px 14px;font:inherit;font-size:16px;border:1px solid #B9B2A3;background:#fff;color:var(--ink)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:20px;height:20px;margin-top:3px;flex:none}
+.small{font-size:13px;color:var(--mist)}
+.small a{color:#fff}
+footer{background:var(--ink);color:#DDE3E4;font-size:14px;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{color:#fff}
+@media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+ section{padding:56px 0}.hero{padding:72px 0}
+ .wrap,.nav{padding-left:20px;padding-right:20px}
+ .hero h1{font-size:36px}h2{font-size:28px}
+ .g4,.g2{grid-template-columns:1fr}
+ .nav img{width:56px;height:56px}
+ .nav nav{gap:16px;font-size:14px}
+}
+
+.page-hero{padding:96px 0 80px}
+.page-hero h1{font-size:52px;line-height:1.1;max-width:820px;margin-bottom:20px}
+.page-hero p{font-size:19px;max-width:640px;margin:0;color:#F1F3F3}
+.nav nav a.on{color:var(--slate);text-decoration:underline;text-underline-offset:6px}
+.person{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:start;background:#fff;padding:32px}
+.person img,.person .ph{width:200px;height:200px;object-fit:cover;display:block}
+.person .ph{background:var(--slate);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:56px}
+.person h3{font-size:26px;color:var(--green);margin-bottom:4px}
+.role{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin:0 0 14px}
+.person p{margin:0 0 12px}
+.article{max-width:760px}
+.article h3{font-size:26px;color:var(--green);margin:40px 0 12px}
+.article p,.article li{font-size:17px}
+.article ul{padding-left:22px}
+.article li{margin-bottom:8px}
+.toc{display:grid;gap:12px;margin:0 0 48px;padding:0;list-style:none}
+.toc a{display:flex;justify-content:space-between;padding:18px 24px;background:#fff;text-decoration:none;color:var(--green);font-family:'Playfair Display',serif;font-size:20px}
+.toc a:hover{background:var(--slate);color:#fff}
+.guide{background:#fff;padding:48px;margin-bottom:32px;scroll-margin-top:110px}
+.guide h2{font-size:34px}
+.note{background:var(--sand);padding:20px 24px;font-size:15px;margin-top:24px}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:24px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.steps li{background:#fff;padding:28px;color:var(--ink)}
+.steps b{display:block;font-family:'Playfair Display',serif;font-size:20px;color:var(--green);margin-bottom:8px;font-weight:500}
+@media (max-width:640px){
+ .page-hero h1{font-size:34px}
+ .person{grid-template-columns:1fr;padding:24px}
+ .person img,.person .ph{width:140px;height:140px}
+ .guide{padding:28px 20px}.guide h2{font-size:26px}
+ .steps{grid-template-columns:1fr}
+}
+.photo{background-color:var(--slate);background-size:cover;background-position:center}
+.band{height:380px;background-size:cover;background-position:center 60%}
+@media (max-width:640px){.band{height:220px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <a href="index.html"><img src="logo.png" alt="International Lawyers Copenhagen, home"></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="events.html">Events</a><a href="careers.html" class="on" aria-current="page">Career guides</a><a href="index.html#newsletter">Newsletter</a><a href="about.html#partners">Partnerships</a><a href="index.html#join">Join</a></nav>
+ </div>
+</header>
+<main>
+
+<section class="photo page-hero dark" style="background-image:linear-gradient(rgba(30,48,51,.62),rgba(82,107,116,.78)),url('https://images.unsplash.com/photo-1620805368151-8d5ce3a92d3f?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1800')"><div class="wrap">
+ <p class="eyebrow">Career guides</p>
+ <h1>Building a legal career in Denmark.</h1>
+ <p>Practical advice for internationally trained lawyers, written by people who have made the move themselves.</p>
+</div></section>
+
+<section class="sand"><div class="wrap">
+ <ul class="toc">
+  <li><a href="#cv">The Danish legal CV <span aria-hidden="true">→</span></a></li>
+  <li><a href="#interviews">Preparing for interviews <span aria-hidden="true">→</span></a></li>
+  <li><a href="#networking">Networking the Danish way <span aria-hidden="true">→</span></a></li>
+  <li><a href="#recruiters">How legal hiring works in Denmark <span aria-hidden="true">→</span></a></li>
+ </ul>
+
+ <article class="guide article" id="cv">
+  <p class="eyebrow">Guide 1</p>
+  <h2>The Danish legal CV</h2>
+  <p>Danish employers read CVs quickly and value clarity over decoration. Your goal is to make a foreign legal background easy to understand in under a minute.</p>
+  <h3>Keep it short and structured</h3>
+  <ul>
+   <li>Aim for one to two pages, most recent experience first.</li>
+   <li>Open with a short profile of three or four lines: who you are, your legal specialism, and what you are looking for in Denmark.</li>
+   <li>A professional photo is common on Danish CVs, though not required.</li>
+  </ul>
+  <h3>Translate your background</h3>
+  <ul>
+   <li>Explain your degree and title in plain terms. "Admitted to the Spanish Bar (Abogado), 2026" says more than the local abbreviation alone.</li>
+   <li>Describe what you actually did: the types of contracts, cases and clients, and the jurisdictions involved. Hiring managers may not know your previous firm.</li>
+   <li>Highlight anything cross-border, EU-related or in English: this is often where international lawyers add the most value in Denmark.</li>
+  </ul>
+  <h3>Be honest about languages</h3>
+  <ul>
+   <li>List each language with a clear level, for example using the CEFR scale (B1, C1…). If you are learning Danish, say so and where you are in your studies.</li>
+   <li>Many in-house and international roles work in English, so don't rule yourself out because your Danish is still developing.</li>
+  </ul>
+  <h3>Add a tailored cover letter</h3>
+  <p>Most Danish applications include a one-page cover letter (ansøgning). Make it specific to the role: why this company, what you bring, and how your international background helps them. A generic letter is easy to spot.</p>
+ </article>
+
+ <article class="guide article" id="interviews">
+  <p class="eyebrow">Guide 2</p>
+  <h2>Preparing for interviews</h2>
+  <p>Danish interviews are often relaxed in tone but thorough in substance. Expect a conversation rather than an interrogation, and expect to be asked about how you work, not just what you know.</p>
+  <h3>What the process often looks like</h3>
+  <ul>
+   <li>A first interview with the hiring manager, often joined by HR or a team member.</li>
+   <li>A second round that may include a practical case, such as reviewing a contract clause or drafting a short advice note.</li>
+   <li>Some companies use personality or ability tests. These are normal and not a sign that something is wrong.</li>
+  </ul>
+  <h3>How to prepare</h3>
+  <ul>
+   <li>Know the company's business, not just its legal team. In-house roles especially value commercial understanding.</li>
+   <li>Prepare examples of collaboration and independence. Danish workplaces are flat, and you will be expected to take ownership.</li>
+   <li>Be ready to explain how your legal background applies here, and what you would need to learn about Danish law.</li>
+  </ul>
+  <h3>Tone matters</h3>
+  <p>Be direct, friendly and modest. Overselling can come across badly in Denmark; clear examples of what you did speak for themselves. Using first names, including with senior people, is normal.</p>
+ </article>
+
+ <article class="guide article" id="networking">
+  <p class="eyebrow">Guide 3</p>
+  <h2>Networking the Danish way</h2>
+  <p>Many positions in Denmark are filled through people's networks. For international lawyers, building one from scratch is often the single most effective thing you can do.</p>
+  <h3>Coffee meetings work</h3>
+  <ul>
+   <li>Ask for a short coffee (15–30 minutes) to learn about someone's role or team, not for a job.</li>
+   <li>Come with two or three specific questions, and respect their time.</li>
+   <li>End by asking who else they think you should talk to.</li>
+  </ul>
+  <h3>LinkedIn is widely used</h3>
+  <ul>
+   <li>Keep your profile in English, with a clear headline about your legal focus and that you are based in Denmark.</li>
+   <li>Always add a short personal note to connection requests.</li>
+   <li>Share and comment on legal topics you know. It is a low-effort way to become visible.</li>
+  </ul>
+  <h3>Follow up, lightly</h3>
+  <p>Send a short thank-you after a meeting, and keep in touch every few months with something useful, such as an article or an event invitation. Persistence works; pressure doesn't.</p>
+  <div class="note">ILC's networking matches pair you with another member for a coffee every month. <a href="index.html#join">Join</a> to take part.</div>
+ </article>
+
+ <article class="guide article" id="recruiters">
+  <p class="eyebrow">Guide 4</p>
+  <h2>How legal hiring works in Denmark</h2>
+  <p>Understanding the market helps you target your search and set realistic expectations.</p>
+  <h3>Where international lawyers find roles</h3>
+  <ul>
+   <li><strong>In-house legal teams</strong> at international companies often work in English and value cross-border experience.</li>
+   <li><strong>Law firms</strong> with international clients or practice groups, especially in EU law, corporate, tech and compliance.</li>
+   <li><strong>Compliance, contract management and legal operations</strong> roles, which can be a strong first step.</li>
+  </ul>
+  <h3>Titles and qualifications</h3>
+  <p>The title "advokat" is protected in Denmark and requires Danish qualification. Lawyers qualified in another EU country may be able to practise under their home title by registering with the Danish Bar and Law Society (Advokatsamfundet). Many in-house roles don't require a Danish title at all. Check the rules that apply to you with Advokatsamfundet directly.</p>
+  <h3>Working with recruiters</h3>
+  <ul>
+   <li>Legal recruiters can open doors to roles that are never advertised. Be clear about your languages, jurisdictions and the type of role you want.</li>
+   <li>Keep your CV and LinkedIn profile consistent; recruiters will check both.</li>
+  </ul>
+  <div class="note">Are you a legal recruiter in Denmark? We'd love to add your insights to this guide. <a href="mailto:internationallawyerscopenhagen@gmail.com?subject=Recruiter%20insights%20for%20ILC">Get in touch</a>.</div>
+ </article>
+ <p style="font-size:14px">These guides are general information to help you get started, not legal advice.</p>
+</div></section>
+</main>
+<footer>
+ <div class="wrap">
+  <span>© 2026 International Lawyers Copenhagen · Copenhagen, Denmark · Photos: Unsplash</span>
+  <span><a href="https://www.instagram.com/internationallawyerscopenhagen/">Instagram</a> · <a href="mailto:internationallawyerscopenhagen@gmail.com">Contact</a> · <a href="privacy.html">Privacy policy</a></span>
+ </div>
+</footer>
+</body>
+</html>
